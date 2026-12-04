@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Fitsync",
+    "slug": "kinetiq",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kinetiq.app"
+    },
+    "android": {
+      "package": "com.kinetiq.app",
+      "softwareKeyboardLayoutMode": "resize",
+      "adaptiveIcon": {
+        "backgroundColor": "#F5F2FF"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "75aee8dd-7662-4446-8e5c-530fa29db6d5"
+      }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-status-bar"
+    ]
+  }
+}
